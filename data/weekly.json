@@ -1,21 +1,22 @@
 {
-  "week": "2026-11-02",
-  "title": "Tuần này: có Tool GIWA (Linux), chưa thêm kèo mới",
-  "summary": "Đã viết xong tool tự giao dịch cho GIWA theo yêu cầu (#1), test 5/5; cần chạy lệnh phát hành sau khi merge. Flop Labs vẫn chưa mở testnet, GenLayer đang ở Season 2.",
+  "week": "2026-11-30",
+  "title": "Tuần này: Flop Labs đã mở testnet nhưng CHƯA tính điểm — chưa cần cày",
+  "summary": "Testnet Flop Labs mở đúng 24/11, nhưng FAQ chính thức ghi điểm airdrop chỉ bắt đầu từ một block kích hoạt sẽ công bố sau; làm bây giờ được 0 điểm. Không có issue nào, không tìm được kèo miễn phí mới có nguồn chính thức xác minh được. PR này gộp luôn nội dung 3 tuần trước (#5, #6, #7) chưa merge.",
   "steps": [
     {
-      "keo": "GIWA (Upbit)",
-      "text": "Merge PR, chạy `bash tools/publish.sh giwa` rồi tải Tool GIWA (Linux), làm 4 bước trên giao diện"
+      "keo": "Flop Labs",
+      "text": "Đọc FAQ testnet chính thức: thấy ghi số block/ngày kích hoạt thì mới bắt đầu dùng AI compute",
+      "link": "https://docs.flop.network/docs/testnet-and-timeline"
+    },
+    {
+      "keo": "Flop Labs",
+      "text": "Bật chuông X @flop_labs; KHÔNG chạy script “kiếm voucher” của cộng đồng trên GitHub, không nhập 12 từ khôi phục vào đâu",
+      "link": "https://x.com/flop_labs"
     },
     {
       "keo": "GIWA (Upbit)",
-      "text": "Mỗi ngày xin ETH ở GIWA Faucet (0.005 ETH / 24h) — tool không tự xin faucet được",
+      "text": "Mỗi ngày xin ETH ở GIWA Faucet (0.005 ETH / 24h) để Tool GIWA có gas",
       "link": "https://faucet.giwa.io"
-    },
-    {
-      "keo": "Arc (Circle)",
-      "text": "Xin thêm USDC + EURC ở faucet nếu Tool Arc báo sắp hết gas",
-      "link": "https://faucet.circle.com"
     },
     {
       "keo": "GenLayer",
@@ -23,14 +24,12 @@
       "link": "https://portal.genlayer.foundation"
     },
     {
-      "keo": "Flop Labs",
-      "text": "Testnet chưa mở — chỉ cần bật chuông X @flop_labs, cảnh giác token FLOP giả",
-      "link": "https://x.com/flop_labs"
+      "keo": "Arc (Circle)",
+      "text": "Chưa có tin airdrop cho người dùng testnet — chỉ xin faucet khi Tool Arc báo hết gas",
+      "link": "https://faucet.circle.com"
     }
   ],
   "new": [],
-  "tools": [
-    "GIWA"
-  ],
-  "pr": "https://github.com/phuclt093/LT_AirdropTracker/pull/2"
+  "tools": [],
+  "pr": ""
 }
