@@ -38,8 +38,11 @@ if os.path.exists(f"dist/{i}/ltfarm-{i}-windows-x64.zip"): dl["windows"]=base+f"
 found=False
 for a in d["airdrops"]:
     if a["id"]==keo:
-        mode=json.load(open(f"{i}/tool.json",encoding="utf-8")).get("mode","gui")
+        meta_t=json.load(open(f"{i}/tool.json",encoding="utf-8"))
+        mode=meta_t.get("mode","gui")
+        faucets=meta_t.get("faucets") or (a.get("tool") or {}).get("faucets")
         a["tool"]={"id":i,"name":name,"version":ver,"mode":mode,"notes":notes,"downloads":dl,"release":f"https://github.com/{repo}/releases/tag/{tag}"}
+        if faucets: a["tool"]["faucets"]=faucets
         found=True
 if not found: sys.exit(f"Không thấy kèo {keo} trong airdrops.json")
 json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=2); open(p,'a').write("\n")

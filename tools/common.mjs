@@ -241,8 +241,11 @@ export async function runApp(tool) {
       tool, isWin,
       info: () => {
         const cfg = loadCfg(); const st = scheduleStatus(tool.id);
+        const faucets = Array.isArray(tool.chain.faucets) && tool.chain.faucets.length
+          ? tool.chain.faucets
+          : (tool.chain.faucet ? [{ name: "Mở faucet", url: tool.chain.faucet }] : []);
         return { platform: isWin ? "Windows" : "Linux", address: cfg.privateKey ? new ethers.Wallet(cfg.privateKey).address : null,
-          faucet: tool.chain.faucet, explorer: tool.chain.explorer, dir, schedule: { on: !st.startsWith("đang tắt"), text: st.startsWith("đang tắt") ? "" : "Lịch: " + st } };
+          faucet: tool.chain.faucet, faucets, explorer: tool.chain.explorer, dir, schedule: { on: !st.startsWith("đang tắt"), text: st.startsWith("đang tắt") ? "" : "Lịch: " + st } };
       },
       status: async () => {
         try { return await statusData(); }

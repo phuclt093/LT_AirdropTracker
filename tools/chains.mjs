@@ -8,6 +8,9 @@ export const CHAINS = {
     // Quy ước: biến môi trường <KEY>_RPC để ghi đè RPC (test giả lập dùng cái này)
     explorer: "https://explorer.testnet.arc.io",
     faucet: "https://faucet.circle.com",
+    faucets: [
+      { name: "Circle Faucet (USDC + EURC)", url: "https://faucet.circle.com", note: "10–20 USDC / lần, chọn mạng Arc Testnet" },
+    ],
     nativeSymbol: "USDC",
     nativeDecimals: 18,
     tokens: {
@@ -23,6 +26,11 @@ export const CHAINS = {
     rpc: process.env.GIWA_RPC || "https://sepolia-rpc.giwa.io",
     explorer: "https://sepolia-explorer.giwa.io",
     faucet: "https://faucet.giwa.io",
+    faucets: [
+      { name: "GIWA Faucet (0.005 ETH)", url: "https://faucet.giwa.io", note: "Mỗi 24h" },
+      { name: "Nodit Faucet (0.01 ETH)", url: "https://faucet.lambda256.io/giwa-sepolia", note: "Mỗi 24h" },
+      { name: "Bridge Sepolia → GIWA", url: "https://sepolia-bridge.giwa.io", note: "Chuyển từ ETH Sepolia" },
+    ],
     nativeSymbol: "ETH",
     nativeDecimals: 18,
     // Faucet chỉ cho 0.005–0.01 ETH/ngày → ngưỡng "sắp hết gas" phải nhỏ

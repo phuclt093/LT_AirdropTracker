@@ -118,13 +118,14 @@ details summary{cursor:pointer;color:var(--b);font-weight:600}
 <div class="hint" style="margin-top:8px">MetaMask: bấm ⋮ → Account details → Show private key.</div></div></div>
 
 <div class="card" id="c2"><h2><span class="num">2</span>Xin gas miễn phí &amp; kiểm tra</h2>
-<div class="hint">Mở faucet, dán địa chỉ ví ở bước 1, nhận ${esc(tool.chain.nativeSymbol)} testnet. Xong bấm “Làm mới”.</div>
-<div class="row"><a class="btn" id="faucet" target="_blank" rel="noopener">Mở faucet ↗</a><button id="refresh">↻ Làm mới</button><a class="btn" id="explorer" target="_blank" rel="noopener">Xem ví trên explorer ↗</a></div>
+<div class="hint">Bấm nút Faucet (tool tự copy sẵn địa chỉ ví farm để bạn chỉ cần Ctrl+V dán), nhận ${esc(tool.chain.nativeSymbol)} testnet xong bấm “Làm mới”.</div>
+<div class="row"><span id="faucets2" class="row"></span><button id="refresh">↻ Làm mới</button><a class="btn" id="explorer" target="_blank" rel="noopener">Xem ví trên explorer ↗</a></div>
 <div class="stats" id="stats"></div><div id="statusMsg"></div></div>
 
-<div class="card" id="c3"><h2><span class="num">3</span>Farm thử 1 lần</h2>
-<div class="hint">Tool làm vài giao dịch nhỏ, có nghỉ ngẫu nhiên giữa chừng nên có thể mất vài phút. “Chạy thử” chỉ xem kế hoạch, không gửi giao dịch.</div>
-<div class="row"><button class="pri big" id="farm">▶ Farm ngay</button><button id="dry">Chạy thử</button><span id="farmMsg"></span></div>
+<div class="card" id="c3"><h2><span class="num">3</span>Farm &amp; Faucet nhanh</h2>
+<div class="hint">Tool làm vài giao dịch nhỏ, có nghỉ ngẫu nhiên giữa chừng nên có thể mất vài phút. “Chạy thử” chỉ xem kế hoạch, không gửi giao dịch. (Faucet có captcha nên tool tự copy sẵn ví &amp; mở trang ngay tại đây.)</div>
+<div class="row"><button class="pri big" id="farm">▶ Farm ngay</button><button id="dry">Chạy thử</button><span id="faucets3" class="row"></span><span id="farmMsg"></span></div>
+<div id="farmLowWarn"></div>
 <div class="log" id="log"></div></div>
 
 <div class="card" id="c4"><h2><span class="num">4</span>Tự chạy mỗi ngày</h2>
@@ -143,7 +144,27 @@ async function api(p,body){const r=await fetch(p,{method:body?"POST":"GET",heade
 let tt;function toast(s){const e=$("toast");e.textContent=s;e.style.display="block";clearTimeout(tt);tt=setTimeout(()=>e.style.display="none",2200)}
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let info=null;
-async function loadInfo(){info=await api("/api/info");$("plat").textContent=info.platform;$("faucet").href=info.faucet;$("dataDir").textContent="Dữ liệu tool: "+info.dir;
+function renderFaucetButtons(el, list, compact){
+  if(!el)return;
+  if(!list||!list.length){el.innerHTML="";return}
+  el.innerHTML=list.map((f,idx)=>'<button type="button" data-faucet-idx="'+idx+'" title="'+(f.note?esc(f.note)+' · ':'')+'Tự copy ví &amp; mở trang">'+
+    (compact?'💧 ':'💧 ')+esc(f.name)+' ↗</button>').join("")+
+    (list.length>1?'<button type="button" data-faucet-all="1" title="Tự copy ví &amp; mở tất cả faucet">💧 Mở tất cả ('+list.length+') ↗</button>':"");
+}
+async function openFaucetUrl(urls){
+  if(info&&info.address){
+    try{await navigator.clipboard.writeText(info.address);toast("Đã copy địa chỉ ví — dán (Ctrl+V) vào trang Faucet!")}catch(e){}
+  }
+  urls.forEach(u=>window.open(u,"_blank","noopener"));
+}
+document.addEventListener("click",(e)=>{
+  const b=e.target.closest("[data-faucet-idx]");
+  if(b&&info&&info.faucets){const f=info.faucets[Number(b.dataset.faucetIdx)];if(f)openFaucetUrl([f.url]);return}
+  if(e.target.closest("[data-faucet-all]")&&info&&info.faucets){openFaucetUrl(info.faucets.map(f=>f.url));return}
+});
+async function loadInfo(){info=await api("/api/info");$("plat").textContent=info.platform;$("dataDir").textContent="Dữ liệu tool: "+info.dir;
+  renderFaucetButtons($("faucets2"),info.faucets,false);
+  renderFaucetButtons($("faucets3"),info.faucets,true);
   if(info.address){$("keyView").style.display="";$("keyEdit").style.display="none";$("addr").textContent=info.address;$("c1").classList.add("done");$("explorer").href=info.explorer+"/address/"+info.address;$("explorer").style.display=""}
   else{$("keyView").style.display="none";$("keyEdit").style.display="";$("c1").classList.remove("done");$("explorer").style.display="none"}
   $("schedPill").textContent=info.schedule.on?"✅ Đang bật":"Đang tắt";$("schedPill").className="pill"+(info.schedule.on?" on":"");$("c4").classList.toggle("done",info.schedule.on);
@@ -151,14 +172,16 @@ async function loadInfo(){info=await api("/api/info");$("plat").textContent=info
   ["farm","dry","schedOn","refresh"].forEach(id=>$(id).disabled=!info.address);
 }
 async function loadStatus(){
-  if(!info||!info.address){$("stats").innerHTML="";$("statusMsg").innerHTML='<div class="hint">Cài ví ở bước 1 trước.</div>';return}
+  if(!info||!info.address){$("stats").innerHTML="";$("statusMsg").innerHTML='<div class="hint">Cài ví ở bước 1 trước.</div>';$("farmLowWarn").innerHTML="";return}
   $("statusMsg").innerHTML='<div class="hint">Đang đọc số liệu…</div>';
   try{const s=await api("/api/status");
     const cells=[[s.balance+" "+s.symbol,"số dư"],[s.nonce,"giao dịch đã gửi"],[s.days,"ngày đã farm"],...(s.extra||[]).map(x=>[x.value,x.label])];
     $("stats").innerHTML=cells.map(c=>'<div class="st"><b>'+esc(c[0])+'</b><span>'+esc(c[1])+'</span></div>').join("");
-    let m="";if(s.low)m+='<div class="warn">⚠️ Số dư thấp — bấm “Mở faucet” xin thêm '+esc(s.symbol)+' rồi “Làm mới”.</div>';
+    let m="";if(s.low)m+='<div class="warn">⚠️ Số dư thấp — bấm nút 💧 Faucet (đã tự copy sẵn ví) để xin thêm '+esc(s.symbol)+' rồi bấm “Làm mới”.</div>';
     if(s.last)m+='<div class="hint">Lần farm gần nhất: '+new Date(s.last.at).toLocaleString("vi-VN")+' — '+(s.last.skipped?"nghỉ":s.last.ok?'<span class="ok">✅ '+s.last.txCount+' giao dịch</span>':'<span class="err">❌ '+esc(s.last.error||"lỗi")+'</span>')+'</div>';
-    $("statusMsg").innerHTML=m;$("c2").classList.toggle("done",!s.low&&s.balance>0);$("c3").classList.toggle("done",!!(s.last&&s.last.ok&&s.last.txCount>0));
+    $("statusMsg").innerHTML=m;
+    $("farmLowWarn").innerHTML=s.low?'<div class="warn">⚠️ Sắp hết gas ('+esc(s.balance)+' '+esc(s.symbol)+') — bấm nút 💧 Faucet ngay ở trên để nhận thêm rồi bấm Farm lại.</div>':"";
+    $("c2").classList.toggle("done",!s.low&&s.balance>0);$("c3").classList.toggle("done",!!(s.last&&s.last.ok&&s.last.txCount>0));
   }catch(e){$("statusMsg").innerHTML='<div class="warn">Không đọc được số liệu từ mạng: '+esc(e.message)+'</div>'}
 }
 $("saveKey").onclick=async()=>{try{const r=await api("/api/key",{privateKey:$("pk").value});if(r.error)return toast(r.error);$("pk").value="";toast("Đã lưu ví farm");await loadInfo();loadStatus()}catch(e){toast(e.message)}};
