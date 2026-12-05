@@ -77,7 +77,7 @@
         "Xin USDC + EURC ở faucet",
         "Tải Tool Arc, cài ví, bật tự chạy"
       ],
-      "web": "https://docs.arc.network/integrate/connect-to-arc",
+      "web": "https://docs.arc.io/integrate/connect-to-arc",
       "x": "",
       "note": "L1 của Circle, gas trả bằng USDC. Chưa xác nhận airdrop hay points chính thức, đây là kèo cược sớm.",
       "guide": {
@@ -90,9 +90,9 @@
           },
           {
             "t": "Thêm mạng Arc Testnet vào MetaMask",
-            "d": "Cách dễ nhất: bấm nút 🦊 “Thêm mạng vào MetaMask” ở đầu khung hướng dẫn này, rồi bấm Approve → Switch network trong MetaMask. Không phải gõ gì.\nNếu muốn thêm tay: bấm ⋮ trong MetaMask → “Expand view” để mở MetaMask dạng toàn trang (sẽ không bị tắt khi bạn chuyển cửa sổ đi copy), rồi Settings → Networks → Add a network manually, điền:\n• Network name: Arc Testnet\n• RPC URL: https://rpc.testnet.arc.network\n• Chain ID: 5042002\n• Currency symbol: USDC\n• Block explorer: https://testnet.arcscan.app",
-            "link": "https://docs.arc.network/integrate/connect-to-arc",
-            "lt": "docs.arc.network"
+            "d": "Cách dễ nhất: bấm nút 🦊 “Thêm mạng vào MetaMask” ở đầu khung hướng dẫn này, rồi bấm Approve → Switch network trong MetaMask. Không phải gõ gì.\nNếu muốn thêm tay: bấm ⋮ trong MetaMask → “Expand view” để mở MetaMask dạng toàn trang (sẽ không bị tắt khi bạn chuyển cửa sổ đi copy), rồi Settings → Networks → Add a network manually, điền:\n• Network name: Arc Testnet\n• RPC URL: https://rpc.testnet.arc.io\n• Chain ID: 5042002\n• Currency symbol: USDC\n• Block explorer: https://explorer.testnet.arc.io",
+            "link": "https://docs.arc.io/integrate/connect-to-arc",
+            "lt": "docs.arc.io"
           },
           {
             "t": "Xin USDC testnet (dùng làm gas)",
@@ -108,9 +108,9 @@
           },
           {
             "t": "Kiểm tra tiền đã về",
-            "d": "Mở testnet.arcscan.app, dán địa chỉ ví vào ô tìm kiếm. Thấy giao dịch nhận USDC/EURC là ổn. Trong MetaMask, số dư USDC hiện ngay ở mạng Arc Testnet.",
-            "link": "https://testnet.arcscan.app",
-            "lt": "testnet.arcscan.app"
+            "d": "Mở explorer.testnet.arc.io, dán địa chỉ ví vào ô tìm kiếm. Thấy giao dịch nhận USDC/EURC là ổn. Trong MetaMask, số dư USDC hiện ngay ở mạng Arc Testnet.",
+            "link": "https://explorer.testnet.arc.io",
+            "lt": "explorer.testnet.arc.io"
           },
           {
             "t": "Tải Tool Arc để tự farm mỗi ngày",
@@ -119,8 +119,8 @@
           {
             "t": "Mỗi tuần tự dùng 1 dApp thật",
             "d": "Dự án thường đánh giá cao ví dùng sản phẩm thật hơn ví chỉ tự chuyển tiền cho mình. Tìm dApp trong mục ứng dụng/ecosystem ở docs Arc, hoặc các link mà X chính thức của Arc đăng. Chỉ kết nối ví farm, và từ chối mọi yêu cầu ký lạ.",
-            "link": "https://docs.arc.network",
-            "lt": "docs.arc.network"
+            "link": "https://docs.arc.io",
+            "lt": "docs.arc.io"
           }
         ]
       },
@@ -128,7 +128,7 @@
         "chainId": 5042002,
         "chainName": "Arc Testnet",
         "rpcUrls": [
-          "https://rpc.testnet.arc.network"
+          "https://rpc.testnet.arc.io"
         ],
         "nativeCurrency": {
           "name": "USDC",
@@ -136,7 +136,7 @@
           "decimals": 18
         },
         "blockExplorerUrls": [
-          "https://testnet.arcscan.app"
+          "https://explorer.testnet.arc.io"
         ]
       },
       "tool": {

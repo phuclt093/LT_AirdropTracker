@@ -1,7 +1,7 @@
 {
   "id": "arc",
   "name": "Tool farm Arc Testnet",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "mode": "gui",
   "keo": "arc-circle",
   "platforms": [

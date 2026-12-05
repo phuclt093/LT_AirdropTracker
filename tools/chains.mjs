@@ -1,12 +1,12 @@
-// Thông số mạng — lấy từ docs chính thức (docs.arc.network, docs.giwa.io, 11/2026)
+// Thông số mạng — lấy từ docs chính thức (docs.arc.io, docs.giwa.io, 11/2026)
 export const CHAINS = {
   arc: {
     key: "arc",
     name: "Arc Testnet",
     chainId: 5042002,
-    rpc: process.env.ARC_RPC || "https://rpc.testnet.arc.network",
+    rpc: process.env.ARC_RPC || "https://rpc.testnet.arc.io",
     // Quy ước: biến môi trường <KEY>_RPC để ghi đè RPC (test giả lập dùng cái này)
-    explorer: "https://testnet.arcscan.app",
+    explorer: "https://explorer.testnet.arc.io",
     faucet: "https://faucet.circle.com",
     nativeSymbol: "USDC",
     nativeDecimals: 18,
