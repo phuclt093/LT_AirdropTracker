@@ -1,35 +1,15 @@
 {
-  "week": "2026-11-30",
-  "title": "Tuần này: Flop Labs đã mở testnet nhưng CHƯA tính điểm — chưa cần cày",
-  "summary": "Testnet Flop Labs mở đúng 24/11, nhưng FAQ chính thức ghi điểm airdrop chỉ bắt đầu từ một block kích hoạt sẽ công bố sau; làm bây giờ được 0 điểm. Không có issue nào, không tìm được kèo miễn phí mới có nguồn chính thức xác minh được. PR này gộp luôn nội dung 3 tuần trước (#5, #6, #7) chưa merge.",
+  "week": "2026-12-07",
+  "title": "Tuần này: Flop Labs ĐÃ TÍNH ĐIỂM — chat với AI mỗi ngày",
+  "summary": "Từ chiều 30/11, testnet Flop Labs bắt đầu tính voucher (điểm airdrop). Cách dễ nhất cho người mới: dùng FLOP Chat, trả phí bằng test FLOP cho mỗi câu hỏi. Tuần này không thêm kèo mới; các kèo khác không có thay đổi.",
   "steps": [
-    {
-      "keo": "Flop Labs",
-      "text": "Đọc FAQ testnet chính thức: thấy ghi số block/ngày kích hoạt thì mới bắt đầu dùng AI compute",
-      "link": "https://docs.flop.network/docs/testnet-and-timeline"
-    },
-    {
-      "keo": "Flop Labs",
-      "text": "Bật chuông X @flop_labs; KHÔNG chạy script “kiếm voucher” của cộng đồng trên GitHub, không nhập 12 từ khôi phục vào đâu",
-      "link": "https://x.com/flop_labs"
-    },
-    {
-      "keo": "GIWA (Upbit)",
-      "text": "Mỗi ngày xin ETH ở GIWA Faucet (0.005 ETH / 24h) để Tool GIWA có gas",
-      "link": "https://faucet.giwa.io"
-    },
-    {
-      "keo": "GenLayer",
-      "text": "Season 2: nộp 1 đóng góp thật trên Portal (contract có chức năng hoặc bài viết)",
-      "link": "https://portal.genlayer.foundation"
-    },
-    {
-      "keo": "Arc (Circle)",
-      "text": "Chưa có tin airdrop cho người dùng testnet — chỉ xin faucet khi Tool Arc báo hết gas",
-      "link": "https://faucet.circle.com"
-    }
+    { "keo": "Flop Labs", "text": "Mở FLOP Chat, chọn Testnet, tạo ví passkey (1 ví duy nhất)", "link": "https://chat.flop.network" },
+    { "keo": "Flop Labs", "text": "Mỗi ngày hỏi AI 3–5 câu thật, trả bằng test FLOP — đây là việc được tính điểm. Báo lỗi 503 thì thử lại sau vài giờ" },
+    { "keo": "Flop Labs", "text": "Hết token thì xin lại ở faucet (khoảng 10 test FLOP / 24h sau khi đã dùng)", "link": "https://faucet.flop.network" },
+    { "keo": "GIWA (Upbit)", "text": "Vẫn xin ETH ở GIWA Faucet mỗi 24h để Tool GIWA có gas", "link": "https://faucet.giwa.io" },
+    { "keo": "GenLayer", "text": "Season 2 vẫn chạy: nộp 1 đóng góp thật trên Portal nếu chưa làm", "link": "https://portal.genlayer.foundation" }
   ],
   "new": [],
   "tools": [],
-  "pr": "https://github.com/phuclt093/LT_AirdropTracker/pull/8"
+  "pr": ""
 }

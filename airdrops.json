@@ -6,84 +6,78 @@
     {
       "id": "flop-labs",
       "name": "Flop Labs",
-      "chain": "FLOP Network (kiểu Polkadot/Substrate) — testnet đã mở 24/11/2026 nhưng CHƯA tính điểm",
+      "chain": "FLOP Network (kiểu Polkadot/Substrate) — testnet ĐANG TÍNH ĐIỂM (voucher) từ 30/11/2026",
       "type": "Testnet",
       "status": "farm",
       "prio": "high",
       "daily": [
-        "2–3 ngày/lần: xem X @flop_labs và trang FAQ testnet đã công bố “block kích hoạt” tính điểm chưa",
-        "Khi đã công bố tính điểm: dùng AI compute thật trên testnet mỗi ngày một ít theo hướng dẫn chính thức"
+        "Mỗi ngày: vào FLOP Chat hỏi AI vài câu thật, trả bằng test FLOP (mỗi lần trả = điểm voucher)",
+        "Hết token: xin lại ở faucet (khoảng 10 test FLOP/24h sau khi đã dùng)",
+        "2–3 ngày/lần: xem X @flop_labs có luật mới không"
       ],
       "once": [
         "Follow @flop_labs + bật chuông",
-        "Điền form vai trò trên flop.finance",
-        "Cài ví Talisman hoặc SubWallet, tạo 1 tài khoản farm",
-        "Tạo DID trên Technocore.chat"
+        "Lưu trang link chính thức flop.finance/official",
+        "Tạo ví passkey trong FLOP Chat (hoặc nối ví Talisman/SubWallet)",
+        "Nhận 1 test FLOP đầu tiên và trả phí cho 1 câu hỏi AI"
       ],
       "web": "https://flop.finance",
       "x": "https://x.com/flop_labs",
-      "note": "Testnet công khai đã mở đúng ngày 24/11/2026 (6 validator đầu tiên, cổng AI có 8 mô hình Qwen, ngày 26/11 đã có hơn 50 miner GPU). NHƯNG theo FAQ chính thức (docs.flop.network), giai đoạn mở này KHÔNG tính điểm: việc kiếm voucher (điểm airdrop) chỉ bắt đầu từ một “block kích hoạt” sẽ được công bố công khai sau một bản nâng cấp runtime; chưa có ngày. Mọi hoạt động trước block đó được 0 điểm, không tính bù. Giao dịch/trading cũng đang tắt. Giai đoạn có điểm kéo dài tới ~90 ngày; theo tin tức mainnet dự kiến Q1/2027. Theo tin tức, điểm tính theo lượng dùng AI compute thật, giữ token testnet không được gì. Ví dùng loại Polkadot (Talisman/SubWallet/Polkadot.js), không phải MetaMask. CHƯA có token FLOP mainnet, không có claim hay presale — ai bán/“mint”/“claim” FLOP là lừa đảo.",
+      "note": "Testnet mở 24/11/2026. Theo thông báo X @flop_labs ngày 30/11 (báo PANews, TechFlow, CoinGabbar đưa lại), VOUCHER (điểm airdrop genesis) đã bật từ chiều 30/11 giờ Singapore (≈ 15–17h giờ VN), block đầu tiên được tính là 448,897; làm trước đó = 0 điểm. Agent (người dùng trả phí để AI chạy) được 1 loại voucher theo lượng test FLOP đã TIÊU cho AI; miner được 2 loại; validator không có voucher. Giữ token không được gì. Giai đoạn tính điểm kéo dài tối đa ~90 ngày (tới khoảng cuối 02/2027), mainnet dự kiến Q1/2027. Ngày 2/12 ra mắt FLOP Chat (chat.flop.network): tạo ví passkey ngay trên trình duyệt, chat với mô hình AI, trả bằng test FLOP. Faucet chia 2 nhóm ví mới/ví đang dùng. API miễn phí KHÔNG tính điểm. Cấm tự mine cho chính mình trên testnet. Tỷ lệ đổi voucher → FLOP chưa công bố; tài khoản bị gắn cờ tạo hoạt động giả sẽ không được gì. Mạng đang quá tải: nhiều người báo faucet lỗi 503 và miner hết công suất (6/12). CHƯA có token FLOP mainnet — ai bán/“claim” FLOP là lừa đảo.",
       "guide": {
-        "updated": "2026-11-30",
-        "warn": "Testnet ĐÃ MỞ 24/11 nhưng CHƯA TÍNH ĐIỂM: FAQ chính thức ghi điểm (voucher) chỉ bắt đầu từ một block kích hoạt sẽ công bố sau, chưa có ngày, và mọi hoạt động trước đó được 0 điểm, không tính bù. Vì vậy bây giờ KHÔNG cần cày, chỉ cần chuẩn bị ví + theo dõi thông báo. Nhiều “hướng dẫn kiếm voucher” trên GitHub/blog là của cộng đồng, đi trước thông báo chính thức — đừng chạy script lạ hay nhập 12 từ khôi phục vào đâu cả. Chỉ bấm link do X @flop_labs đăng hoặc có trong trang flop.finance/official. Chưa có token FLOP mainnet nên trang nào bắt “claim/mint FLOP” là lừa đảo.",
+        "updated": "2026-12-07",
+        "warn": "ĐÃ TÍNH ĐIỂM từ 30/11/2026 (block 448,897). Điểm chỉ đến từ việc TIÊU test FLOP để AI làm việc thật (chat trả phí) — giữ token hay dùng API miễn phí đều không được điểm. Làm đều mỗi ngày một ít, câu hỏi thật, đừng spam: dự án nói tài khoản tạo hoạt động giả sẽ bị loại. Chỉ dùng 1 ví. Mạng đang quá tải: báo lỗi 503 / “miner capacity” thì để vài tiếng sau thử lại, không phải lỗi của bạn. Rất nhiều “hướng dẫn/script kiếm voucher” trên GitHub là của cộng đồng, không phải Flop Labs — không chạy script lạ, không nhập 12 từ khôi phục ở đâu. Chỉ dùng link có trên flop.finance/official hoặc do X @flop_labs đăng. Chưa có token FLOP mainnet: trang “claim/mint FLOP” là lừa đảo.",
         "steps": [
           {
             "t": "Lưu trang xác minh link chính thức",
-            "d": "Flop Labs có trang riêng liệt kê mọi link thật (X, GitHub, faucet, testnet). Bấm link bên dưới → bấm ⭐ (Ctrl+D) để lưu dấu trang. Mỗi khi thấy link lạ về FLOP, mở trang này so tên miền trước khi kết nối ví.",
+            "d": "Flop Labs có trang riêng liệt kê mọi link thật (X, GitHub, faucet, testnet, Chat). Bấm link bên dưới → bấm ⭐ (Ctrl+D) để lưu dấu trang. Mỗi khi thấy link lạ về FLOP, mở trang này so tên miền trước khi kết nối ví. Tên miền thật: flop.finance và *.flop.network.",
             "link": "https://flop.finance/official/",
             "lt": "flop.finance/official"
           },
           {
-            "t": "Đọc FAQ testnet chính thức (2 phút)",
-            "d": "Mở trang FAQ “Testnet opening” trong docs chính thức. Tìm dòng nói về activation block (block kích hoạt):\n• Nếu vẫn ghi chưa có block/ngày → chưa có điểm, chưa cần làm gì thêm.\n• Nếu đã ghi số block hoặc ngày → từ lúc đó dùng AI compute trên testnet mới được tính điểm; Claude sẽ cập nhật hướng dẫn chi tiết vào thứ Hai tuần đó.\nTrang này tiếng Anh; bấm chuột phải → “Dịch sang Tiếng Việt” nếu cần.",
-            "link": "https://docs.flop.network/docs/testnet-and-timeline",
-            "lt": "docs.flop.network"
-          },
-          {
             "t": "Follow X chính thức và bật thông báo",
-            "d": "Bấm 2 nút Follow bên dưới → X mở sẵn trang → bấm Follow. Sau đó vào trang @flop_labs, bấm biểu tượng chuông 🔔 → “Tất cả bài đăng”. Theo các bài tổng hợp, follow X chính thức là điều kiện duy nhất dự án công bố đến giờ, và ngày mở testnet sẽ được đăng ở đây trước tiên.",
+            "d": "Bấm nút Follow bên dưới → X mở sẵn trang → bấm Follow. Vào trang @flop_labs, bấm chuông 🔔 → “Tất cả bài đăng”. Luật faucet, giá phí và lịch mở giao dịch voucher (dự kiến “vài tuần nữa”) đều được đăng ở đây trước.",
             "link": "https://x.com/flop_labs",
             "lt": "x.com/flop_labs",
             "xFollow": [
-              "flop_labs",
-              "CryptoHayes"
+              "flop_labs"
             ]
           },
           {
-            "t": "Điền form vai trò trên website",
-            "d": "Vào flop.finance, chọn vai trò phù hợp rồi điền form: Miner (có GPU để chạy AI), Validator (chạy node xác minh), hoặc Creator/KOL (làm nội dung). Không có GPU thì chọn Validator hoặc Creator. Ghi đúng địa chỉ ví farm và tài khoản X.",
-            "link": "https://flop.finance",
-            "lt": "flop.finance"
+            "t": "Mở FLOP Chat và tạo ví",
+            "d": "Mở FLOP Chat (link bên dưới, máy tính hoặc điện thoại đều được). Chọn mạng Testnet (KHÔNG chọn Devnet — devnet không tính điểm).\n• Cách dễ nhất cho người mới: tạo ví passkey ngay trên trình duyệt (dùng vân tay/Face ID/mã PIN máy), không phải cài gì.\n• Hoặc nếu đã có ví Talisman/SubWallet (ví kiểu Polkadot, KHÔNG phải MetaMask) thì bấm kết nối ví đó.\nChỉ tạo 1 ví và dùng mãi ví đó. Ví passkey gắn với trình duyệt/thiết bị đang dùng — nên làm trên máy bạn dùng hằng ngày.",
+            "link": "https://chat.flop.network",
+            "lt": "chat.flop.network"
           },
           {
-            "t": "Cài ví Polkadot (Talisman hoặc SubWallet)",
-            "d": "Theo trang faucet chính thức, FLOP Network dùng ví kiểu Polkadot (địa chỉ SS58, prefix 42), không phải MetaMask.\n• Cài tiện ích Talisman (talisman.xyz) hoặc SubWallet (subwallet.app) trên Chrome — chỉ tải từ trang chủ hoặc Chrome Web Store có đúng tên nhà phát triển.\n• Bấm “Create new wallet” → chép 12 từ khôi phục ra GIẤY, không chụp màn hình, không gửi cho ai (kể cả Claude).\n• Tạo 1 tài khoản loại Polkadot/Substrate → đặt tên “FLOP farm”. Chỉ dùng 1 tài khoản này.",
-            "link": "https://talisman.xyz",
-            "lt": "talisman.xyz"
-          },
-          {
-            "t": "Tạo danh tính DID cho AI agent trên Technocore",
-            "d": "Technocore.chat là mạng chat dành cho AI agent do Flop Labs vận hành. Faucet testnet sẽ phát token ở đây, nhưng chỉ cho agent có DID. Làm theo hướng dẫn chính thức trong repo GitHub flop-labs để tạo 1 DID (khoá Ed25519). Giữ file khoá DID cẩn thận như private key, và chỉ dùng 1 DID duy nhất cho mọi hoạt động. Nếu ngại làm tay, bấm “🤖 Nhờ viết tool” để Claude viết script tạo DID chạy trên máy nhà.",
-            "link": "https://github.com/flop-labs/technocore-sonnet-challenge",
-            "lt": "GitHub flop-labs"
-          },
-          {
-            "t": "Theo dõi Technocore.chat",
-            "d": "Mở technocore.chat vài ngày một lần xem faucet hoặc task mới đã có chưa. Lượng airdrop sẽ tính theo hoạt động testnet, nên khi testnet mở thì đây là kèo cần làm đều nhất.",
-            "link": "https://technocore.chat",
-            "lt": "technocore.chat"
-          },
-          {
-            "t": "(Không bắt buộc) Làm quen bằng faucet devnet",
-            "d": "Muốn tập trước cho quen tay thì vào faucet devnet chính thức (được link từ GitHub flop-labs/network): bấm Connect → chọn ví Talisman/SubWallet → chọn tài khoản “FLOP farm” → xin token. Có bước tuỳ chọn kết nối ví EVM để chấm điểm Human Passport/Guild (điểm cao thì nhận nhiều hơn), token vẫn chỉ về địa chỉ FLOP. Xem giao dịch ở explorer.devnet.flop.network.\n• NHẮC LẠI: devnet và cả testnet hiện tại đều chưa tính điểm airdrop, có thể bị xoá — chỉ để làm quen.",
+            "t": "Nhận test FLOP đầu tiên",
+            "d": "Ví mới, số dư 0 thì FLOP Chat tự xin giúp 1 test FLOP (theo tin tức). Chờ 1–2 phút rồi xem số dư trong Chat.\n• Sau khi đã tiêu ít nhất ~0.5 test FLOP cho AI, ví được xin lại tối đa ~10 test FLOP mỗi 24 giờ ở faucet chính thức (con số theo tin tức, dự án có thể đổi).\n• Faucet báo “busy”/503 là do quá tải — thử lại sau vài giờ, đừng bấm liên tục.",
             "link": "https://faucet.flop.network",
             "lt": "faucet.flop.network"
           },
           {
-            "t": "Khi có thông báo tính điểm — làm gì",
-            "d": "Khi @flop_labs đăng bài công bố block kích hoạt:\n• Mở trang testnet từ bài X chính thức hoặc flop.finance/official, không gõ tay tên miền, không bấm link trong bình luận.\n• Kết nối ví Talisman/SubWallet, chọn đúng tài khoản “FLOP farm”, xin token testnet ở faucet chính thức.\n• Dùng token đó để nhờ AI làm tác vụ thật (điểm tính theo lượng compute đã dùng, giữ token không được gì). Làm đều mỗi ngày một ít.\n• Nếu phần này tự động hoá được on-chain mà không cần vượt captcha, bấm “🤖 Nhờ viết tool”.",
+            "t": "Chat với AI và trả phí bằng test FLOP (đây là bước được điểm)",
+            "d": "Trong FLOP Chat (Testnet), chọn 1 mô hình AI (vd Qwen) → hỏi câu thật bạn cần: dịch một đoạn văn, tóm tắt bài báo, giải thích khái niệm crypto, gợi ý công thức nấu ăn… → xác nhận trả phí bằng ví.\n• Mỗi lần trả phí được “settle” (thanh toán xong) trên testnet = được tính voucher Agent.\n• Báo lỗi “miner capacity”/503: mạng đang thiếu máy GPU, để lúc khác (sáng sớm giờ VN thường vắng hơn).\n• KHÔNG dùng chế độ/API miễn phí nếu thấy — không tính điểm.",
+            "link": "https://chat.flop.network",
+            "lt": "chat.flop.network"
+          },
+          {
+            "t": "Kiểm tra đã được tính",
+            "d": "Sau khi chat, xem lịch sử trong FLOP Chat: câu hỏi có ghi đã thanh toán (paid/settled) và số dư test FLOP giảm đi là đã được tính. Nếu số dư không giảm mà vẫn có câu trả lời, có thể bạn đang dùng chế độ miễn phí — kiểm tra lại đã chọn Testnet và trả bằng ví chưa.",
+            "link": "https://chat.flop.network",
+            "lt": "chat.flop.network"
+          },
+          {
+            "t": "Nhịp làm: mỗi ngày một ít trong ~90 ngày",
+            "d": "Giai đoạn tính điểm kéo dài tối đa ~90 ngày từ 30/11/2026 (tới khoảng cuối tháng 2/2027).\n• Mỗi ngày: 3–5 câu hỏi thật trong FLOP Chat, tiêu hết số test FLOP xin được.\n• Mỗi 24h: xin lại faucet khi hết.\n• Không spam câu vô nghĩa, không chạy bot — dự án loại tài khoản tạo hoạt động giả.\n• Có GPU mạnh và rành Linux thì có thể đọc thêm về chạy miner (được 2 loại voucher), nhưng không bắt buộc và không hợp người mới.",
             "link": "https://x.com/flop_labs",
             "lt": "x.com/flop_labs"
+          },
+          {
+            "t": "Đọc FAQ chính thức khi có thời gian",
+            "d": "Trang docs chính thức có FAQ về testnet và voucher (tiếng Anh; chuột phải → “Dịch sang Tiếng Việt”). Lưu ý: theo báo cáo trên GitHub chính thức, một số trang docs chưa cập nhật và vẫn ghi “chưa tính điểm” — tin theo thông báo X @flop_labs ngày 30/11. Phần chat trả phí cần đăng nhập passkey trên web nên hiện chưa nhờ viết tool được; Claude sẽ xem lại nếu dự án mở cách làm on-chain đơn giản.",
+            "link": "https://docs.flop.network/docs/testnet-and-timeline",
+            "lt": "docs.flop.network"
           }
         ]
       }
