@@ -1,36 +1,15 @@
 {
-  "week": "2026-11-02",
-  "title": "Tuần này: có Tool GIWA (Linux), chưa thêm kèo mới",
-  "summary": "Đã viết xong tool tự giao dịch cho GIWA theo yêu cầu (#1), test 5/5; cần chạy lệnh phát hành sau khi merge. Flop Labs vẫn chưa mở testnet, GenLayer đang ở Season 2.",
+  "week": "2026-12-07",
+  "title": "Tuần này: Flop Labs ĐÃ TÍNH ĐIỂM — chat với AI mỗi ngày",
+  "summary": "Từ chiều 30/11, testnet Flop Labs bắt đầu tính voucher (điểm airdrop). Cách dễ nhất cho người mới: dùng FLOP Chat, trả phí bằng test FLOP cho mỗi câu hỏi. Tuần này không thêm kèo mới; các kèo khác không có thay đổi.",
   "steps": [
-    {
-      "keo": "GIWA (Upbit)",
-      "text": "Merge PR, chạy `bash tools/publish.sh giwa` rồi tải Tool GIWA (Linux), làm 4 bước trên giao diện"
-    },
-    {
-      "keo": "GIWA (Upbit)",
-      "text": "Mỗi ngày xin ETH ở GIWA Faucet (0.005 ETH / 24h) — tool không tự xin faucet được",
-      "link": "https://faucet.giwa.io"
-    },
-    {
-      "keo": "Arc (Circle)",
-      "text": "Xin thêm USDC + EURC ở faucet nếu Tool Arc báo sắp hết gas",
-      "link": "https://faucet.circle.com"
-    },
-    {
-      "keo": "GenLayer",
-      "text": "Season 2: nộp 1 đóng góp thật trên Portal (contract có chức năng hoặc bài viết)",
-      "link": "https://portal.genlayer.foundation"
-    },
-    {
-      "keo": "Flop Labs",
-      "text": "Testnet chưa mở — chỉ cần bật chuông X @flop_labs, cảnh giác token FLOP giả",
-      "link": "https://x.com/flop_labs"
-    }
+    { "keo": "Flop Labs", "text": "Mở FLOP Chat, chọn Testnet, tạo ví passkey (1 ví duy nhất)", "link": "https://chat.flop.network" },
+    { "keo": "Flop Labs", "text": "Mỗi ngày hỏi AI 3–5 câu thật, trả bằng test FLOP — đây là việc được tính điểm. Báo lỗi 503 thì thử lại sau vài giờ" },
+    { "keo": "Flop Labs", "text": "Hết token thì xin lại ở faucet (khoảng 10 test FLOP / 24h sau khi đã dùng)", "link": "https://faucet.flop.network" },
+    { "keo": "GIWA (Upbit)", "text": "Vẫn xin ETH ở GIWA Faucet mỗi 24h để Tool GIWA có gas", "link": "https://faucet.giwa.io" },
+    { "keo": "GenLayer", "text": "Season 2 vẫn chạy: nộp 1 đóng góp thật trên Portal nếu chưa làm", "link": "https://portal.genlayer.foundation" }
   ],
   "new": [],
-  "tools": [
-    "GIWA"
-  ],
-  "pr": "https://github.com/phuclt093/LT_AirdropTracker/pull/2"
+  "tools": [],
+  "pr": ""
 }
