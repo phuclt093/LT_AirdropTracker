@@ -1,15 +1,35 @@
 {
-  "week": "2026-12-07",
-  "title": "Tuần này: Flop Labs ĐÃ TÍNH ĐIỂM — chat với AI mỗi ngày",
-  "summary": "Từ chiều 30/11, testnet Flop Labs bắt đầu tính voucher (điểm airdrop). Cách dễ nhất cho người mới: dùng FLOP Chat, trả phí bằng test FLOP cho mỗi câu hỏi. Tuần này không thêm kèo mới; các kèo khác không có thay đổi.",
+  "week": "2026-12-14",
+  "title": "Tuần này: tiếp tục chat Flop mỗi ngày, faucet lỗi thì dùng trang riêng",
+  "summary": "Tuần này không có kèo mới xác minh được và không có lỗi tool nào được báo. Flop Labs vẫn tính voucher; faucet trong FLOP Chat hay lỗi 503 nhưng trang faucet riêng vẫn chạy.",
   "steps": [
-    { "keo": "Flop Labs", "text": "Mở FLOP Chat, chọn Testnet, tạo ví passkey (1 ví duy nhất)", "link": "https://chat.flop.network" },
-    { "keo": "Flop Labs", "text": "Mỗi ngày hỏi AI 3–5 câu thật, trả bằng test FLOP — đây là việc được tính điểm. Báo lỗi 503 thì thử lại sau vài giờ" },
-    { "keo": "Flop Labs", "text": "Hết token thì xin lại ở faucet (khoảng 10 test FLOP / 24h sau khi đã dùng)", "link": "https://faucet.flop.network" },
-    { "keo": "GIWA (Upbit)", "text": "Vẫn xin ETH ở GIWA Faucet mỗi 24h để Tool GIWA có gas", "link": "https://faucet.giwa.io" },
-    { "keo": "GenLayer", "text": "Season 2 vẫn chạy: nộp 1 đóng góp thật trên Portal nếu chưa làm", "link": "https://portal.genlayer.foundation" }
+    {
+      "keo": "Flop Labs",
+      "text": "Mỗi ngày hỏi AI 3–5 câu thật trong FLOP Chat (Testnet), trả bằng test FLOP — đây là việc được tính điểm",
+      "link": "https://chat.flop.network"
+    },
+    {
+      "keo": "Flop Labs",
+      "text": "Hết token: nút xin trong Chat lỗi 503/429 thì sang trang faucet riêng (≈10 test FLOP/24h, cần đã tiêu ≥0.5)",
+      "link": "https://faucet.flop.network"
+    },
+    {
+      "keo": "GIWA (Upbit)",
+      "text": "Xin ETH ở GIWA Faucet mỗi 24h để Tool GIWA có gas",
+      "link": "https://faucet.giwa.io"
+    },
+    {
+      "keo": "Arc (Circle)",
+      "text": "Tool Arc báo sắp hết gas thì xin thêm USDC ở faucet Circle",
+      "link": "https://faucet.circle.com"
+    },
+    {
+      "keo": "GenLayer",
+      "text": "Season 2 vẫn chạy: nộp 1 đóng góp thật trên Portal nếu chưa làm",
+      "link": "https://portal.genlayer.foundation"
+    }
   ],
   "new": [],
   "tools": [],
-  "pr": "https://github.com/phuclt093/LT_AirdropTracker/pull/9"
+  "pr": ""
 }
