@@ -1,36 +1,35 @@
 {
-  "week": "2026-11-02",
-  "title": "Tuần này: có Tool GIWA (Linux), chưa thêm kèo mới",
-  "summary": "Đã viết xong tool tự giao dịch cho GIWA theo yêu cầu (#1), test 5/5; cần chạy lệnh phát hành sau khi merge. Flop Labs vẫn chưa mở testnet, GenLayer đang ở Season 2.",
+  "week": "2026-12-14",
+  "title": "Tuần này: tiếp tục chat Flop mỗi ngày, faucet lỗi thì dùng trang riêng",
+  "summary": "Tuần này không có kèo mới xác minh được và không có lỗi tool nào được báo. Flop Labs vẫn tính voucher; faucet trong FLOP Chat hay lỗi 503 nhưng trang faucet riêng vẫn chạy.",
   "steps": [
     {
-      "keo": "GIWA (Upbit)",
-      "text": "Merge PR, chạy `bash tools/publish.sh giwa` rồi tải Tool GIWA (Linux), làm 4 bước trên giao diện"
+      "keo": "Flop Labs",
+      "text": "Mỗi ngày hỏi AI 3–5 câu thật trong FLOP Chat (Testnet), trả bằng test FLOP — đây là việc được tính điểm",
+      "link": "https://chat.flop.network"
+    },
+    {
+      "keo": "Flop Labs",
+      "text": "Hết token: nút xin trong Chat lỗi 503/429 thì sang trang faucet riêng (≈10 test FLOP/24h, cần đã tiêu ≥0.5)",
+      "link": "https://faucet.flop.network"
     },
     {
       "keo": "GIWA (Upbit)",
-      "text": "Mỗi ngày xin ETH ở GIWA Faucet (0.005 ETH / 24h) — tool không tự xin faucet được",
+      "text": "Xin ETH ở GIWA Faucet mỗi 24h để Tool GIWA có gas",
       "link": "https://faucet.giwa.io"
     },
     {
       "keo": "Arc (Circle)",
-      "text": "Xin thêm USDC + EURC ở faucet nếu Tool Arc báo sắp hết gas",
+      "text": "Tool Arc báo sắp hết gas thì xin thêm USDC ở faucet Circle",
       "link": "https://faucet.circle.com"
     },
     {
       "keo": "GenLayer",
-      "text": "Season 2: nộp 1 đóng góp thật trên Portal (contract có chức năng hoặc bài viết)",
+      "text": "Season 2 vẫn chạy: nộp 1 đóng góp thật trên Portal nếu chưa làm",
       "link": "https://portal.genlayer.foundation"
-    },
-    {
-      "keo": "Flop Labs",
-      "text": "Testnet chưa mở — chỉ cần bật chuông X @flop_labs, cảnh giác token FLOP giả",
-      "link": "https://x.com/flop_labs"
     }
   ],
   "new": [],
-  "tools": [
-    "GIWA"
-  ],
-  "pr": "https://github.com/phuclt093/LT_AirdropTracker/pull/2"
+  "tools": [],
+  "pr": ""
 }
