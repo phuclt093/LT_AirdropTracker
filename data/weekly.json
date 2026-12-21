@@ -1,36 +1,37 @@
 {
-  "week": "2026-11-02",
-  "title": "Tuần này: có Tool GIWA (Linux), chưa thêm kèo mới",
-  "summary": "Đã viết xong tool tự giao dịch cho GIWA theo yêu cầu (#1), test 5/5; cần chạy lệnh phát hành sau khi merge. Flop Labs vẫn chưa mở testnet, GenLayer đang ở Season 2.",
+  "week": "2026-12-21",
+  "title": "Tuần này: thêm kèo nhỏ Writ trên GIWA, Flop vẫn là kèo chính",
+  "summary": "Không có lỗi tool hay issue nào được báo. Thêm Writ (quyền chọn BTC trên GIWA Sepolia, có Writ Points, ưu tiên thấp) vì dùng chung ví và gas với GIWA. Flop Labs vẫn tính voucher, các kèo khác không có tin mới.",
   "steps": [
     {
-      "keo": "GIWA (Upbit)",
-      "text": "Merge PR, chạy `bash tools/publish.sh giwa` rồi tải Tool GIWA (Linux), làm 4 bước trên giao diện"
-    },
-    {
-      "keo": "GIWA (Upbit)",
-      "text": "Mỗi ngày xin ETH ở GIWA Faucet (0.005 ETH / 24h) — tool không tự xin faucet được",
-      "link": "https://faucet.giwa.io"
-    },
-    {
-      "keo": "Arc (Circle)",
-      "text": "Xin thêm USDC + EURC ở faucet nếu Tool Arc báo sắp hết gas",
-      "link": "https://faucet.circle.com"
-    },
-    {
-      "keo": "GenLayer",
-      "text": "Season 2: nộp 1 đóng góp thật trên Portal (contract có chức năng hoặc bài viết)",
-      "link": "https://portal.genlayer.foundation"
+      "keo": "Flop Labs",
+      "text": "Mỗi ngày hỏi AI 3–5 câu thật trong FLOP Chat (Testnet), trả bằng test FLOP — đây là việc được tính điểm",
+      "link": "https://chat.flop.network"
     },
     {
       "keo": "Flop Labs",
-      "text": "Testnet chưa mở — chỉ cần bật chuông X @flop_labs, cảnh giác token FLOP giả",
-      "link": "https://x.com/flop_labs"
+      "text": "Hết token thì xin ở trang faucet riêng (≈10 test FLOP/24h) nếu nút trong Chat bị lỗi",
+      "link": "https://faucet.flop.network"
+    },
+    {
+      "keo": "Writ (trên GIWA)",
+      "text": "Kèo mới: kết nối ví farm GIWA, tham gia Early Access và viết 1 quyền chọn nhỏ bằng test USDC (xem 📖 hướng dẫn)",
+      "link": "https://writ.fi"
+    },
+    {
+      "keo": "GIWA (Upbit)",
+      "text": "Xin ETH ở GIWA Faucet mỗi 24h, để lại ≥0.001 ETH cho Writ",
+      "link": "https://faucet.giwa.io"
+    },
+    {
+      "keo": "GenLayer",
+      "text": "Season 2 vẫn chạy: nộp 1 đóng góp thật trên Portal nếu chưa làm",
+      "link": "https://portal.genlayer.foundation"
     }
   ],
-  "new": [],
-  "tools": [
-    "GIWA"
+  "new": [
+    "Writ (trên GIWA)"
   ],
-  "pr": "https://github.com/phuclt093/LT_AirdropTracker/pull/2"
+  "tools": [],
+  "pr": ""
 }
