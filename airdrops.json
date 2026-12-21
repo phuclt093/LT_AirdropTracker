@@ -260,6 +260,94 @@
       }
     },
     {
+      "id": "writ",
+      "name": "Writ (trên GIWA)",
+      "chain": "GIWA Sepolia (chain 91342) — testnet, tiền test",
+      "type": "Testnet",
+      "status": "farm",
+      "prio": "low",
+      "daily": [
+        "1–2 lần/tuần: mở 1 quyền chọn nhỏ (put) bằng test USDC trên writ.fi"
+      ],
+      "once": [
+        "Kết nối ví farm GIWA vào writ.fi",
+        "Tham gia Early Access (Writ Points)",
+        "Viết quyền chọn (option) đầu tiên"
+      ],
+      "web": "https://writ.fi",
+      "x": "",
+      "note": "Giao thức quyền chọn BTC (options, thế chấp đủ, giá theo Pyth) chạy trên GIWA Sepolia với test USDC và test BTC. Trang writ.fi ghi dự án được chọn vào Phase 3 của GASOK (chương trình ươm tạo của GIWA). Chiến dịch điểm Early Access (Writ Points) mở khoảng giữa tháng 12/2026 theo các trang tổng hợp airdrop; Writ CHƯA công bố token hay airdrop, contract CHƯA audit. Thêm ngày 21/12/2026, ưu tiên thấp: chủ yếu vì dùng chung ví và gas với kèo GIWA.",
+      "guide": {
+        "updated": "2026-12-21",
+        "warn": "Chưa có token, chưa công bố airdrop; Writ Points có thể không đổi được gì. Chỉ dùng tiền TEST trên GIWA Sepolia — trang nào bắt nạp USDC/BTC thật hoặc chuyển sang mạng chính là sai, đóng lại ngay. Contract chưa audit nên chỉ dùng ví farm (ví không có tiền thật). Link chính thức duy nhất đã xác minh là writ.fi; số điểm từng nhiệm vụ chỉ lấy từ trang tổng hợp, có thể khác trên trang thật.",
+        "steps": [
+          {
+            "t": "Dùng ví farm GIWA và thêm mạng GIWA Sepolia",
+            "d": "Dùng đúng ví MetaMask farm bạn đang dùng cho kèo GIWA (không cần tạo ví mới). Chưa có mạng thì bấm nút 🦊 “Thêm mạng vào MetaMask” ở đầu khung này → Approve → Switch network.\nThêm tay: Network name GIWA Sepolia • RPC https://sepolia-rpc.giwa.io • Chain ID 91342 • Symbol ETH • Explorer https://sepolia-explorer.giwa.io",
+            "link": "https://docs.giwa.io",
+            "lt": "docs.giwa.io"
+          },
+          {
+            "t": "Có ít ETH test để trả gas",
+            "d": "Cần khoảng 0.001 ETH trên GIWA Sepolia. Xin ở GIWA Faucet (0.005 ETH / 24h, dán địa chỉ ví rồi bấm nhận). Nếu Tool GIWA đang chạy thì để lại ít nhất 0.001 ETH cho Writ.",
+            "link": "https://faucet.giwa.io",
+            "lt": "faucet.giwa.io"
+          },
+          {
+            "t": "Mở writ.fi và kết nối ví",
+            "d": "Gõ tay địa chỉ writ.fi (đừng bấm link từ tin nhắn lạ). Bấm nút kết nối ví (Connect) → chọn MetaMask → kiểm tra MetaMask đang ở mạng GIWA Sepolia. Nếu trang hỏi chuyển mạng sang mạng khác GIWA Sepolia thì từ chối.",
+            "link": "https://writ.fi",
+            "lt": "writ.fi"
+          },
+          {
+            "t": "Tham gia Early Access để nhận Writ Points",
+            "d": "Trên writ.fi tìm mục Early Access / Points và làm theo (thường là bấm tham gia rồi ký 1 tin nhắn trong MetaMask — ký tin nhắn không tốn phí). Theo trang tổng hợp: tham gia ≈100 điểm, viết quyền chọn đầu tiên ≈200 điểm. Bỏ qua phần mời bạn bè nếu không có người thật muốn chơi — không tự tạo ví phụ để tự mời.",
+            "link": "https://writ.fi",
+            "lt": "writ.fi"
+          },
+          {
+            "t": "Lấy test USDC trên trang",
+            "d": "Viết quyền chọn put cần thế chấp bằng test USDC. Tìm nút nhận/mint test USDC (faucet) ngay trên writ.fi và bấm nhận → xác nhận giao dịch trong MetaMask. Không thấy nút nào thì chờ tuần sau (Claude sẽ kiểm tra lại) — không mua USDC thật.",
+            "link": "https://writ.fi",
+            "lt": "writ.fi"
+          },
+          {
+            "t": "Viết quyền chọn đầu tiên (cash-secured put)",
+            "d": "Chọn mức giá BTC bạn chấp nhận “mua” và ngày đáo hạn → trang hiện phí (premium) bạn nhận ngay → bấm ký/xác nhận. Lần đầu MetaMask sẽ hỏi 2 lần: Approve (cho phép dùng test USDC) rồi giao dịch chính.\n• Báo giá chỉ có hiệu lực ~20 giây: hết hạn thì bấm lấy giá lại.\n• Chọn số tiền nhỏ, đây chỉ là tiền test.\n• Chốt giá đáo hạn lúc 08:00 UTC = 15:00 giờ Việt Nam.",
+            "link": "https://writ.fi",
+            "lt": "writ.fi"
+          },
+          {
+            "t": "Kiểm tra đã xong",
+            "d": "Dán địa chỉ ví vào ô tìm kiếm của GIWA Sepolia Explorer: thấy giao dịch mới tới contract của Writ là xong. Điểm Writ Points xem trong mục Points/Early Access trên writ.fi.",
+            "link": "https://sepolia-explorer.giwa.io",
+            "lt": "sepolia-explorer.giwa.io"
+          },
+          {
+            "t": "Nhịp làm: 1–2 lần mỗi tuần",
+            "d": "Sau 15:00 giờ VN ngày đáo hạn, vào writ.fi xem quyền chọn đã kết thúc, rồi mở 1 quyền chọn mới nhỏ. Không cần làm mỗi ngày. Phần này cần ký trên web và đọc báo giá nên hiện chưa nhờ viết tool; khi Writ có docs và địa chỉ contract chính thức thì có thể bấm “🤖 Nhờ viết tool”.",
+            "link": "https://writ.fi",
+            "lt": "writ.fi"
+          }
+        ]
+      },
+      "network": {
+        "chainId": 91342,
+        "chainName": "GIWA Sepolia",
+        "rpcUrls": [
+          "https://sepolia-rpc.giwa.io"
+        ],
+        "nativeCurrency": {
+          "name": "Ether",
+          "symbol": "ETH",
+          "decimals": 18
+        },
+        "blockExplorerUrls": [
+          "https://sepolia-explorer.giwa.io"
+        ]
+      }
+    },
+    {
       "id": "genlayer",
       "name": "GenLayer",
       "chain": "GenLayer Studionet / Bradbury",

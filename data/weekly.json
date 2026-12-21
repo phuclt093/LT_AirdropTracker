@@ -1,7 +1,7 @@
 {
-  "week": "2026-12-14",
-  "title": "Tuần này: tiếp tục chat Flop mỗi ngày, faucet lỗi thì dùng trang riêng",
-  "summary": "Tuần này không có kèo mới xác minh được và không có lỗi tool nào được báo. Flop Labs vẫn tính voucher; faucet trong FLOP Chat hay lỗi 503 nhưng trang faucet riêng vẫn chạy.",
+  "week": "2026-12-21",
+  "title": "Tuần này: thêm kèo nhỏ Writ trên GIWA, Flop vẫn là kèo chính",
+  "summary": "Không có lỗi tool hay issue nào được báo. Thêm Writ (quyền chọn BTC trên GIWA Sepolia, có Writ Points, ưu tiên thấp) vì dùng chung ví và gas với GIWA. Flop Labs vẫn tính voucher, các kèo khác không có tin mới.",
   "steps": [
     {
       "keo": "Flop Labs",
@@ -10,18 +10,18 @@
     },
     {
       "keo": "Flop Labs",
-      "text": "Hết token: nút xin trong Chat lỗi 503/429 thì sang trang faucet riêng (≈10 test FLOP/24h, cần đã tiêu ≥0.5)",
+      "text": "Hết token thì xin ở trang faucet riêng (≈10 test FLOP/24h) nếu nút trong Chat bị lỗi",
       "link": "https://faucet.flop.network"
     },
     {
-      "keo": "GIWA (Upbit)",
-      "text": "Xin ETH ở GIWA Faucet mỗi 24h để Tool GIWA có gas",
-      "link": "https://faucet.giwa.io"
+      "keo": "Writ (trên GIWA)",
+      "text": "Kèo mới: kết nối ví farm GIWA, tham gia Early Access và viết 1 quyền chọn nhỏ bằng test USDC (xem 📖 hướng dẫn)",
+      "link": "https://writ.fi"
     },
     {
-      "keo": "Arc (Circle)",
-      "text": "Tool Arc báo sắp hết gas thì xin thêm USDC ở faucet Circle",
-      "link": "https://faucet.circle.com"
+      "keo": "GIWA (Upbit)",
+      "text": "Xin ETH ở GIWA Faucet mỗi 24h, để lại ≥0.001 ETH cho Writ",
+      "link": "https://faucet.giwa.io"
     },
     {
       "keo": "GenLayer",
@@ -29,7 +29,9 @@
       "link": "https://portal.genlayer.foundation"
     }
   ],
-  "new": [],
+  "new": [
+    "Writ (trên GIWA)"
+  ],
   "tools": [],
-  "pr": "https://github.com/phuclt093/LT_AirdropTracker/pull/10"
+  "pr": ""
 }
