@@ -350,25 +350,36 @@
     {
       "id": "genlayer",
       "name": "GenLayer",
-      "chain": "GenLayer Studionet / Bradbury",
+      "chain": "GenLayer (token GEN đã ra mắt 15/12/2026) — Season 2 điểm vẫn chạy trên Studionet / Bradbury",
       "type": "Testnet",
-      "status": "farm",
-      "prio": "mid",
+      "status": "claim",
+      "prio": "high",
       "daily": [
-        "Vào Discord GenLayer trò chuyện / hỏi đáp (tính XP)"
+        "Vào Discord GenLayer trò chuyện / hỏi đáp thật (tính XP cho Season 2)"
       ],
       "once": [
-        "Kết nối ví + X + Discord trên Portal",
+        "Kiểm tra ví đã đăng ký có GEN để claim ở airdrop.genlayer.com (đọc kỹ luật khoá 80% trước khi bấm)",
+        "Kết nối ví + X + Discord trên Portal (Season 2)",
         "Deploy 1 contract mẫu trên GenLayer Studio",
         "Nộp đóng góp đầu tiên trên Portal"
       ],
       "web": "https://portal.genlayer.foundation",
       "x": "",
-      "note": "Season 1 đã chốt snapshot 25/10 và đóng đăng ký 26/10/2026. Season 2 bắt đầu 26/10, điểm được cộng dồn. Kèo này cần đóng góp thật (build hoặc viết bài), làm social không thì không đủ.",
+      "note": "Theo nhiều trang tin (TechFlow, CoinGabbar, Blockmagnates, EdgeCap) đưa lại ngày 15–17/12/2026: GenLayer đã TGE token GEN ngày 15/12/2026 (họ gọi là “THE DAY”), lên Kraken, KuCoin và Aerodrome (Base); việc nhận GEN cho ví đã đăng ký Season 1 (đăng ký đóng cuối 10/2026) làm tại airdrop.genlayer.com. Theo các bài này: mở 20% ngay khi claim, 80% còn lại mở dần trong 4 tháng; mỗi ví chỉ claim 1 lần, phí giao dịch được tài trợ; rút sớm khi chưa mở hết có thể MẤT phần còn khoá — phải đọc điều khoản trên trang trước khi bấm. Phiên cập nhật tự động không mở được trang chính thức để đối chiếu nên ghi rõ là theo tin tức. Season 2 (từ 26/10) vẫn tính điểm tới mainnet, chưa công bố tỷ lệ đổi ra GEN. Kèo này cần đóng góp thật (build hoặc viết bài), làm social không thì không đủ.",
       "guide": {
-        "updated": "2026-11-01",
-        "warn": "Season 1 đã đóng (snapshot 25/10/2026). Bây giờ là Season 2. Ở Season 1, điều kiện là ≥150 GLP kèm 1 đóng góp được duyệt hoặc có Discord XP. Chỉ làm task onboarding/social thì KHÔNG đủ. Ngoài ra faucet có captcha nên không tự động hoá được.",
+        "updated": "2026-12-28",
+        "warn": "Token GEN đã ra mắt 15/12/2026 (theo tin tức, chưa đối chiếu được trực tiếp trang chính thức trong phiên tự động). Chỉ claim ở airdrop.genlayer.com, KHÔNG bao giờ nhập seed phrase hay trả “phí claim”. Rút sớm có thể mất phần GEN còn khoá — đọc điều khoản trước. Season 2 vẫn tính điểm, cần đóng góp thật; faucet có captcha nên không tự động hoá được.",
         "steps": [
+          {
+            "t": "Kiểm tra và claim GEN (chỉ ví đã đăng ký Season 1)",
+            "d": "Mở airdrop.genlayer.com — gõ tay đúng tên miền, KHÔNG bấm link trong tin nhắn/bình luận (đang có nhiều trang giả “claim GEN on Base”). Kết nối đúng ví đã đăng ký trước khi đăng ký đóng (cuối 10/2026).\n• Có tên trong danh sách: trang hiện số GEN. Theo tin tức, phí claim được tài trợ, mỗi ví chỉ claim 1 lần và không hoàn tác được.\n• Không có tên: ví đó không đủ điều kiện Season 1 — tập trung làm Season 2 ở các bước dưới.\nTrang nào đòi seed phrase, private key, chuyển tiền hay “phí claim” là LỪA ĐẢO.",
+            "link": "https://airdrop.genlayer.com",
+            "lt": "airdrop.genlayer.com"
+          },
+          {
+            "t": "Đọc kỹ luật khoá trước khi rút",
+            "d": "Theo các bài báo: 20% mở ngay khi claim, 80% mở dần trong 4 tháng. Một số bài cảnh báo rút/chuyển sớm khi chưa mở hết có thể mất vĩnh viễn phần còn khoá. Hãy đọc điều khoản hiện trên trang claim (mục Terms) trước khi bấm bất kỳ nút rút nào. Không chắc thì cứ để yên, chưa bán vội."
+          },
           {
             "t": "Vào Portal và kết nối tài khoản",
             "d": "Mở portal.genlayer.foundation (kiểm tra kỹ đúng tên miền, kèo này hay bị giả mạo). Kết nối ví farm, rồi liên kết X và Discord theo hướng dẫn trên Portal. Điểm GLP và đóng góp của bạn đều hiện ở đây.",
